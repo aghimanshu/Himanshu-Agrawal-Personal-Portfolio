@@ -1,102 +1,202 @@
-Himanshu Agrawal — VS Code-style Portfolio
+<div align="center">
 
-A developer portfolio designed to look and feel like a code editor. Built with plain HTML, CSS and JavaScript: no framework, no build step, no dependencies.
+# 💻 Himanshu Agrawal
 
-Lead Software Engineer | .NET, Azure, Microservices | HL7 FHIR · Pune, India
+### Lead Software Engineer · .NET · Azure · Microservices · HL7 FHIR
 
-Features
-IDE layout: title bar, menu bar, activity bar, sidebar, editor tabs, breadcrumbs, bottom panel, status bar.
-Files as pages: home.tsx, about.html, projects.js, skills.json, experience.ts, contact.css, README.md and the resume tab.
-Activity bar: Explorer, Search, Source Control, Download Resume, Copilot, Settings.
-Search: finds text across projects, experience and skills.
-Source Control: work history shown as a commit graph; the commit box emails you the message.
-Download Resume: downloads Agrawal_Himanshu_Resume.pdf.
-Command palette (Ctrl+P): commands and files, keyboard navigation.
-Copilot panel: a chat that answers questions about projects, experience, skills, education and contact details. It is keyword-based, not a live AI.
-Terminal / Problems / Output panel: a working terminal with commands (see below).
-Settings panel:
-7 colour themes: Himanshu Dark, Rosé Pine, Tokyo Night, Catppuccin, Nord, Gruvbox, Dracula
-Modes: Zen, Presentation (larger text), Reduce Motion
-Effects: animated background, custom cursor
-Font size control and reset
-Settings are saved in the browser (localStorage)
-Animations: typing effect, count-up stats, animated skill bars, card hover effects, particle background.
-Responsive: the sidebar and Copilot collapse on small screens.
-Run it
+*A portfolio that doesn't look like a portfolio, it looks like the editor I work in.*
 
-Quickest: double-click index.html. The resume download works this way too.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![No Build Step](https://img.shields.io/badge/build_step-none-4ec9b0?style=for-the-badge)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-0-ff79c6?style=for-the-badge)
 
-Local server (recommended):
+📍 Pune, India &nbsp;·&nbsp; 🔗 [LinkedIn](https://linkedin.com/in/himanshu-agrawal-1011) &nbsp;·&nbsp; ✉️ himanshuag8625@gmail.com
 
-bash
-npx serve .
-# or
-python3 -m http.server 8000
+</div>
 
-Then open http://localhost:8000.
+---
 
-Fonts (Syne and JetBrains Mono) load from Google Fonts. Offline, the site falls back to system fonts.
+## ✨ What is this?
 
-Project structure
+Instead of a scrolling landing page, this portfolio is a **working VS Code-style IDE in the browser**. Visitors open files, search the code, browse a commit graph, run terminal commands, switch themes and chat with a Copilot, and every file is a real section of my story.
+
+```
+┌───────────────────────────────────────────────────────────────┬──────────────┐
+│ ● ● ●        ⌕ himanshu-agrawal : portfolio   Ctrl P          │              │
+├───────────────────────────────────────────────────────────────┤              │
+│ File  Edit  View  Go  Run  Terminal  Help  Copilot            │  ✦ Himanshu's│
+├──┬──────────────┬─────────────────────────────────────────────┤    AI        │
+│▤ │ PORTFOLIO    │ home.tsx │ projects.js │ experience.ts      │  Assistant   │
+│⌕ │ ⚛ home.tsx   │─────────────────────────────────────────────│              │
+│⑂ │ ◧ about.html │  // hello world !! Welcome to my portfolio  │  Ask about   │
+│⤓ │ JS projects  │  Himanshu                                   │  projects,   │
+│✦ │ {} skills    │  Agrawal                                    │  skills,     │
+│  │ TS exp.      │  > Designing secure .NET APIs…              │  experience  │
+│  │ # contact    │─────────────────────────────────────────────│              │
+│⚙ │ ✦ Copilot    │ TERMINAL │ PROBLEMS │ OUTPUT                │              │
+├──┴──────────────┴─────────────────────────────────────────────┴──────────────┤
+│ ⎇ main    Himanshu's Portfolio              TypeScript React  UTF-8  🎨 Theme │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🚀 Highlights
+
+| | |
+|---|---|
+| 🗂️ **Files as pages** | `home.tsx` · `about.html` · `projects.js` · `skills.json` · `experience.ts` · `contact.css` · `README.md` · resume |
+| ⌨️ **Command palette** | `Ctrl+P` to jump to any file or run any command, with full keyboard navigation |
+| 🔎 **Search** | Find text across all projects, experience and skills |
+| 🌿 **Source Control** | My career shown as a git commit graph. The commit box emails me your message |
+| ⤓ **One-click resume** | Downloads `Agrawal_Himanshu_Resume.pdf` straight from the activity bar |
+| ✦ **Copilot chat** | Ask about projects, experience, skills, education or contact details (keyword-based, not a live AI) |
+| 🖥️ **Terminal** | `help`, `whoami`, `skills`, `projects`, `exp`, `theme dracula`, `open contact`… |
+| 🎨 **7 themes** | Himanshu Dark · Rosé Pine · Tokyo Night · Catppuccin · Nord · Gruvbox · Dracula |
+| 🧩 **Modes** | Zen Mode · Presentation Mode · Reduce Motion |
+| 🌌 **Motion** | Particle network background, typing effect, count-up stats, animated skill bars, hover effects, custom cursor |
+| 📱 **Responsive** | Sidebar and Copilot collapse into overlays on small screens |
+| 💾 **Remembers you** | Theme, modes and font size are saved in the browser |
+
+---
+
+## 📈 The Work Behind It
+
+Numbers from my resume, shown on the site:
+
+| Metric | Where |
+|---|---|
+| **5+ years** building production .NET Core microservices | Career |
+| **5,000–20,000 requests/day** on an 11–20-service SMART on FHIR platform | CitiusTech (Abbott) |
+| **15+ REST APIs** for freight workflows | Aramex |
+| **Up to 40%** SQL Server performance improvement | WNS Global Services |
+| **2,000+ documents/month** processed by an OCR pipeline | WNS Global Services |
+
+---
+
+## ⚡ Quick Start
+
+```bash
+# 1. unzip and enter the folder
+cd himanshu-portfolio
+
+# 2a. just open it
+open index.html            # macOS  (Windows: start index.html)
+
+# 2b. or serve it locally
+npx serve .                # or: python3 -m http.server 8000
+```
+
+No `npm install`. No bundler. No framework.
+
+> Fonts (Syne and JetBrains Mono) load from Google Fonts. Offline, the site falls back to system fonts.
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl` + `P` | Command palette |
+| `Ctrl` + `Shift` + `C` | Open / close Copilot |
+| `Ctrl` + `Shift` + `F` | Search |
+| `Ctrl` + `Shift` + `G` | Source Control |
+| `Ctrl` + `` ` `` | Toggle terminal |
+| `Ctrl` + `B` | Toggle sidebar |
+| `F11` | Fullscreen |
+| `Esc` | Close palette, menus, settings |
+| `↑` `↓` | Palette navigation · terminal history |
+
+> Some browsers reserve a few shortcuts. Everything is also reachable from the menu bar, activity bar and palette.
+
+---
+
+## 🖥️ Try the Terminal
+
+Press `` Ctrl+` `` and type:
+
+```text
+help                 list commands
+whoami               who is this?
+skills               everything in the stack
+projects             all projects
+exp                  career timeline
+theme tokyo          switch theme
+open contact         open a file
+clear                clear the screen
+```
+
+---
+
+## 🗂️ Project Structure
+
+```
 himanshu-portfolio/
-├── index.html                  Page shell
+├── index.html                      page shell
 ├── css/
-│   └── style.css               All styles, animations, panels
+│   └── style.css                   styles, themes, animations, panels
 ├── js/
-│   ├── data.js                 Your content: projects, experience, skills, themes, file list
-│   ├── app.js                  Page views, Copilot answers, terminal, background animation
-│   └── ui.js                   Activity bar, Search, Source Control, palette, settings, menus, shortcuts
+│   ├── data.js                     ✏️  your content (projects, experience, skills, themes)
+│   ├── app.js                      page views · Copilot answers · terminal · background canvas
+│   └── ui.js                       activity bar · search · source control · palette · settings · menus
 ├── assets/
-│   └── Agrawal_Himanshu_Resume.pdf
+│   └── Agrawal_Himanshu_Resume.pdf the file behind "Download Resume"
 └── README.md
-Customise
-What	Where
-Email, phone, LinkedIn	js/data.js: the E, PH and LI constants at the top
-Projects	js/data.js: the P array. Each entry is [title, category, tags, dates, description]. Categories: Healthcare, Logistics, Document AI, Enterprise, AI Builds
-Experience	js/data.js: the X array. Each entry is [role, company, dates, location, bullets]
-Skills	js/data.js: the SK object
-Colour themes	js/data.js: the TH object. Order: background, sidebar, panel, text, muted, accent, accent 1, accent 2, accent 3, emoji
-Files in the explorer	js/data.js: the FS array
-Typing messages on the home page	js/app.js: the w array inside show()
-Copilot answers	js/app.js: the KB array (pattern and answer)
-Home page text and stats	js/app.js: V.home
-About text	js/app.js: V.about
-Resume file	Replace assets/Agrawal_Himanshu_Resume.pdf and keep the same name
+```
 
-To add a GitHub link, add another <a class=lk …> entry in V.contact in js/app.js, copying the LinkedIn one.
+---
 
-Keyboard shortcuts
-Shortcut	Action
-Ctrl + P	Command palette
-Ctrl + Shift + C	Open or close Copilot
-Ctrl + Shift + F	Search
-Ctrl + Shift + G	Source Control
-Ctrl + `	Toggle terminal
-Ctrl + B	Toggle sidebar
-F11	Fullscreen
-Esc	Close palette, menus and settings
-↑ / ↓	Move in the palette; terminal history
+## 🛠️ Make It Yours
 
-Some browsers reserve a few shortcuts (for example Ctrl+Shift+C). The same actions are available from the menu bar, activity bar and palette.
+| I want to change… | Edit |
+|---|---|
+| Email, phone, LinkedIn | `js/data.js`: `E`, `PH`, `LI` at the top |
+| Projects | `js/data.js`: `P`, each entry `[title, category, tags, dates, description]` |
+| Experience | `js/data.js`: `X`, each entry `[role, company, dates, location, bullets]` |
+| Skills | `js/data.js`: `SK` |
+| Themes | `js/data.js`: `TH`, order: background, sidebar, panel, text, muted, accent, accent 1–3, emoji |
+| Sidebar files | `js/data.js`: `FS` |
+| Home typing messages | `js/app.js`: the `w` array inside `show()` |
+| Copilot answers | `js/app.js`: `KB` |
+| Hero text and stats | `js/app.js`: `V.home` |
+| Resume | replace `assets/Agrawal_Himanshu_Resume.pdf`, keeping the file name |
+| GitHub link | copy the LinkedIn `<a class=lk …>` in `V.contact` (`js/app.js`) |
 
-Terminal commands
+---
 
-help · whoami · about · skills · projects · exp · contact · ls · open <file> · theme <name> · clear
+## 🌍 Deploy in 60 Seconds
 
-Deploy
+It is 100% static, so upload the folder as it is.
 
-It is a static site, so upload the whole folder as it is:
+- **GitHub Pages:** push to a repo, then *Settings → Pages → Deploy from branch*
+- **Netlify:** drag the folder onto [app.netlify.com/drop](https://app.netlify.com/drop)
+- **Vercel:** run `npx vercel` in the folder
 
-GitHub Pages: push to a repository, then Settings → Pages → deploy from the main branch.
-Netlify: drag and drop the folder at app.netlify.com/drop.
-Vercel: npx vercel in the folder.
-Notes and limitations
-The contact form and the Source Control commit box open your email app (mailto:). No data is stored on a server.
-The Copilot is rule-based and only knows what is in the portfolio data.
-The AI-labelled projects (CargoMind, MediAssist, ShipDocs, SmartScribe, SpendWise, StockSense) are marked "AI concept" because they have no dates or employer. Change the label in js/data.js if they are shipped work.
-Settings are stored in the browser's localStorage. Use Settings → Reset Settings to clear them.
-Tech
+---
 
-HTML5 · CSS3 (custom properties, grid, flexbox, keyframes) · Vanilla JavaScript · Canvas API · Google Fonts
+## 🔍 Good to Know
+
+- The contact form and commit box open your email app (`mailto:`). Nothing is stored on a server.
+- The Copilot is rule-based. It answers only from the data in this portfolio.
+- The AI-labelled projects (CargoMind, MediAssist, ShipDocs, SmartScribe, SpendWise, StockSense) are tagged *AI concept*. Change the label in `js/data.js` if any are shipped work.
+- *Settings → Reset Settings* clears all saved preferences.
+
+---
+
+## 🧰 Built With
+
+HTML5 · CSS3 (custom properties, grid, flexbox, keyframes) · Vanilla JavaScript (ES6+) · Canvas API · localStorage
+
+---
+
+<div align="center">
+
+**Built to be explored, not scrolled.** 🚀
+
+*Thanks for visiting, press `Ctrl+P` and start browsing.*
 
 © Himanshu Agrawal
+
+</div>
